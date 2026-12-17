@@ -1,0 +1,33 @@
+# Vivado / Xilinx
+*.jou
+*.log
+*.str
+*.bit
+*.bin
+*.ltx
+*.xpr
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+*.srcs/
+.Xil/
+vivado*.backup.*
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+lab_6/host/data/
+lab_6/host/results/
+
+# OS & Editors
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*~
